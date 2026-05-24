@@ -1,0 +1,6 @@
+{
+  "note": "Synthetic test-only credentials.",
+  "sendgrid_api_key": "SG.onwhgllpojts25dfon2gs3.llpojts25dfon2gs3thfuytgl3uo44tgllx01234567",
+  "mailgun_private_key": "key-onwhgllpojts25dfon2gs3thfuytgl3u",
+  "datadog_api_key": "onwhgllpojts25dfon2gs3thfuytgl3u"
+}
